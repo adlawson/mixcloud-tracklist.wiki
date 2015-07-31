@@ -1,2 +1,2 @@
 Developer installation instructions
- - Chrome
+ - [Chrome development](https://github.com/adlawson/ext-mixcloud/wiki/Chrome-development)
